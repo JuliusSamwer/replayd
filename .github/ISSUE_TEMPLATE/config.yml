@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Spec proposal (RFC)
+    url: https://github.com/replayd/replayd/blob/main/CONTRIBUTING.md#spec-contributions
+    about: For substantive spec changes, open an RFC PR using spec/rfcs/0000-template.md.
+  - name: Security vulnerability
+    url: https://github.com/replayd/replayd/security/advisories/new
+    about: Report security issues privately via GitHub's vulnerability reporting.
+  - name: Discussions
+    url: https://github.com/replayd/replayd/discussions
+    about: Questions, ideas, and general discussion.
